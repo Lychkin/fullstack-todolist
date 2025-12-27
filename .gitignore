@@ -1,0 +1,21 @@
+# зависимости
+/node_modules
+node_modules
+/.pnp
+.pnp.js
+
+# логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor / IDE
+.vscode/
+.idea/
+
+# production
+/build
+
+# окружение
+.env
+env
